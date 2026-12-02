@@ -9,12 +9,12 @@
  * AntiFOMO for Discord
  * Source stylesheet. Bootstrap/import files should reference this file to receive updates automatically.
  * Otherwise, use this file for local-hosted blocking, understanding no updates automatically apply.
-*/
+ */
 
 ul[aria-label="Direct Messages"] > *:where(      /* Hide Nitro, Shop, and Quests */
-  :has(a[href="/shop"]),
-  :has(a[href="/store"]),
-  :has(a[href*="/quest"]) )
+:has(a[href="/shop"]),
+                                                 :has(a[href="/store"]),
+                                                 :has(a[href*="/quest"]) )
 , li:has([aria-label*="Server Boost"])           /* Hide Server Boost */
 , div[aria-label="Send a gift"]                  /* Hide the "Gift" chatbox button */
 , div[aria-label="Apps"]                         /* Hide the "Apps" chatbox button. You can still access your wordle from the "+" menu on the left, stop panicking! */
@@ -59,6 +59,8 @@ ul[aria-label="Direct Messages"] > *:where(      /* Hide Nitro, Shop, and Quests
 , div[role="dialog"]:has( img[src*="2d79c39b63ff64b05e6439fb94317c8686baac6b09b80e229bdc1fc29d0de45f"] ) 	/* Hide promotional "Play MW4 with Nitro" annoyance popup on main screen */
 , div[role="dialog"]:has( img[src*="66a7561a233ffc1a45c8b9a3503623681603ffc716045bb7aab2ff01daec2692"] ) 	/* Hide promotional "Gift Nitro and earn 5000 orbs" on main screen */
 , div.wrapper__19b5e:has(.promotedTag__19b5e)  																/* Hide promoted Quest tiles in voice call sections */
+, div[id^="popout_"]:has( img[src*="30473270c3126bbe715a115495594c1b84f65d85c5a27be4610fb9791e6a49ff"] ) /* Hide promotional "Transform your voice in any call" Voicemod popup on main screen */
+, div[id^="popout_"]:has( a[href*="39188406147479"] )                                                              /* Same Voicemod popup, matched by its "Terms apply" article ID (survives art rotation) */
 
 /* other one-offs that I'm selecting by hash for now, but should build into a more inclusive check... TODO: do this later */
 , .wrapper__11054
