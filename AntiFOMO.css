@@ -16,7 +16,8 @@ ul[aria-label="Direct Messages"] > *:where(      /* Hide Nitro, Shop, and Quests
                                                  :has(a[href="/store"]),
                                                  :has(a[href*="/quest"]) )
 , li:has([aria-label*="Server Boost"])           /* Hide Server Boost */
-, div[aria-label="Send a gift"]                  /* Hide the "Gift" chatbox button */
+, div[aria-label="Give a Gift"]                  /* Hide the "Gift" chatbox button */
+, div[aria-label="Send a gift"]                  /* Older text from before Autumn/Winter 2026 update */
 , div[aria-label="Apps"]                         /* Hide the "Apps" chatbox button. You can still access your wordle from the "+" menu on the left, stop panicking! */
 
 /* Hide Nitro Upsell attempts (in hopes to remove FOMO dark patterns) */
